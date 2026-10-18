@@ -2,11 +2,11 @@
 
 # 👋 Hola, soy Daniel Castelló
 
-### Software Engineer · Blockchain & Game Developer
+### Software Engineer
 
-**Backend · APIs · System Design · Automation & AI**
+**Backend · APIs · System Design · Automation & AI · Blockchain & Game Developer**
 
-Desarrollo software, soluciones Blockchain y videojuegos. Construyo APIs, integraciones y sistemas automatizados con foco en **arquitectura, mantenibilidad, rendimiento y valor de negocio**.
+Construyo productos digitales y soluciones de software con foco en **arquitectura, mantenibilidad, rendimiento y valor de negocio**.
 
 <br>
 
@@ -20,13 +20,9 @@ Desarrollo software, soluciones Blockchain y videojuegos. Construyo APIs, integr
 
 Soy **Ingeniero Informático y Software Engineer**. Desarrollo distintos proyectos propios y combino desarrollo backend, frontend, arquitectura de sistemas, integraciones y automatización para convertir ideas en productos.
 
-También me dedico al **desarrollo Blockchain en el ecosistema Tezos**, utilizando **SmartPy, PyTezos y Taquito**, y al **desarrollo de videojuegos con Phaser y Godot**.
-
-En estas áreas aplico el mismo criterio de ingeniería: **seguridad y trazabilidad** en soluciones Blockchain, y **jugabilidad, rendimiento y experiencia del jugador** en videojuegos.
+Mi trabajo abarca **aplicaciones web, APIs, integración de sistemas, automatización, infraestructura e IA aplicada**, además de **Blockchain y desarrollo de videojuegos**.
 
 Mi foco está en construir sistemas que no solo funcionen, sino que sean **mantenibles, escalables, medibles y alineados con objetivos reales de negocio**.
-
-Trabajo especialmente en la intersección entre **backend, APIs, arquitectura de software, automatización, sistemas asíncronos, infraestructura e IA aplicada**.
 
 Este espacio reúne mis proyectos, experimentos y aprendizajes técnicos, desde la idea y el prototipo hasta la evolución del producto.
 
@@ -210,6 +206,6 @@ Diseño cada proyecto para:
 
 <div align="center">
 
-### De la idea al producto: software, Blockchain y videojuegos.
+### De la idea al producto: diseño, desarrollo y evolución de software.
 
 </div>
