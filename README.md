@@ -50,14 +50,8 @@ Este espacio reúne mis proyectos, experimentos y aprendizajes técnicos, desde 
 
 ### Backend & APIs
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Spiral](https://img.shields.io/badge/Spiral_Framework-111827?style=for-the-badge)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![AdonisJS](https://img.shields.io/badge/AdonisJS-5A45FF?style=for-the-badge&logo=adonisjs&logoColor=white)
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -67,7 +61,12 @@ Este espacio reúne mis proyectos, experimentos y aprendizajes técnicos, desde 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Fullstack
+
+![AdonisJS](https://img.shields.io/badge/AdonisJS-5A45FF?style=for-the-badge&logo=adonisjs&logoColor=white)
 
 ### Blockchain · Tezos
 
@@ -87,8 +86,7 @@ Desarrollo de videojuegos con **Phaser** y **Godot**, con foco en prototipado, m
 ### Bases de datos
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Cloud Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
@@ -98,14 +96,14 @@ Desarrollo de videojuegos con **Phaser** y **Godot**, con foco en prototipado, m
 
 ### Colas, eventos y tareas asíncronas
 
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-C62925?style=for-the-badge)
+![AdonisJS Queues](https://img.shields.io/badge/AdonisJS_Queues-5A45FF?style=for-the-badge&logo=adonisjs&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
 
 ### CI/CD & Repositorios
 
 ![Woodpecker CI](https://img.shields.io/badge/Woodpecker_CI-111827?style=for-the-badge)
-![Drone CI](https://img.shields.io/badge/Drone_CI-212121?style=for-the-badge&logo=drone&logoColor=white)
 ![Gitea](https://img.shields.io/badge/Gitea-609926?style=for-the-badge&logo=gitea&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
@@ -149,7 +147,7 @@ Los iré publicando aquí cuando estén listos para mostrarse abiertamente.
 - Sistemas asíncronos con colas, eventos, workers y procesos en background.
 - Automatización de operaciones y workflows.
 - Integración de herramientas, servicios externos y APIs.
-- Desarrollo de soluciones con PHP, Python y JavaScript.
+- Desarrollo de soluciones con Rust, Python y JavaScript.
 - Aplicaciones frontend con Angular y Nuxt.
 - CI/CD, despliegue y automatización de entornos.
 - IA aplicada a procesos reales de negocio.
