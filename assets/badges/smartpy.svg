@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="28" viewBox="0 0 106 28" role="img" aria-label="SmartPy">
+  <title>SmartPy</title>
+  <rect width="106" height="28" fill="#2C7DF7"/>
+  <!-- https://github.com/TezosTaqueria/taqueria/blob/3150ac57d8c1560e06a5b3fc8ffd3ec279b1d63f/taqueria-vscode-extension/images/smartpy.svg -->
+  <g transform="translate(9.7 6.08) scale(.05)">
+    <path d="M 50,124 C 16.666667,41.333333 33.333333,82.666667 50,124 Z" fill="#c3ebff"/>
+    <path fill="#fff" d="M 0,153 V 72 L 125.5,0 252,73 v 54.5 l -72,42.5 -73,-42 19,-11 53,31 53,-31 V 84.5 L 126,22 20,84 v 58 z"/>
+    <path d="m 51,102 74.20465,-43.07113 71.5907,41.14226 L 178.5,111 126,80 51,123 Z" fill="#c3ebff"/>
+    <path d="m 252,164 v 81 L 126.5,317 0,244 v -54.5 l 72,-42.5 73,42 -19,11 -53,-31 -53,31 v 32.5 L 126,295 232,233 v -58 z" fill="#fff"/>
+    <path fill="#c3ebff" d="M 199.79534,215 125.59069,258.07114 54,216.92887 72.29535,206 l 52.49999,31 75,-43 z"/>
+  </g>
+  <text x="630" y="175" transform="scale(.1)" fill="#fff" text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif" font-size="100" font-weight="bold" letter-spacing="12.5" textLength="620">SMARTPY</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="28" viewBox="0 0 99 28" role="img" aria-label="Phaser">
+  <title>Phaser</title>
+  <rect width="99" height="28" fill="#111827"/>
+  <!-- https://github.com/phaserjs/template-vite/blob/bf90a1f4940d74e0f60f9c585024c744a21f86d4/public/favicon.png -->
+  <g transform="translate(9 6)" shape-rendering="crispEdges">
+    <path fill="#767762" d="M6 7h1v1h-1zM8 8h4v1h-4zM1 9h4v1h-4zM3 12h2v1h-2zM12 12h1v1h-1zM1 13h3v1h-3zM10 13h1v1h-1z"/>
+    <path fill="#871212" d="M1 1h2v1h-2zM0 2h1v1h-1zM3 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM0 10h1v1h-1zM5 10h1v1h-1zM0 11h1v1h-1zM3 11h2v1h-2zM2 12h1v1h-1z"/>
+    <path fill="#ff7c25" d="M1 2h1v1h-1zM3 3h1v1h-1zM4 4h1v1h-1zM3 10h1v1h-1zM1 11h1v1h-1z"/>
+    <path fill="#ffbb3d" d="M2 2h1v1h-1zM2 11h1v1h-1z"/>
+    <path fill="#009faa" d="M7 2h4v1h-4zM6 3h1v1h-1zM11 3h1v1h-1zM12 4h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM6 6h1v1h-1zM8 6h3v1h-3zM12 6h1v1h-1zM7 7h1v1h-1z"/>
+    <path fill="#ff0d0d" d="M1 3h2v1h-2zM1 4h3v1h-3zM1 5h4v1h-4zM1 10h2v1h-2zM4 10h1v1h-1z"/>
+    <path fill="#6ff6ff" d="M7 3h4v1h-4zM6 4h2v1h-2zM10 4h2v1h-2zM6 5h2v1h-2zM11 5h1v1h-1zM7 6h1v1h-1zM11 6h1v1h-1zM8 7h4v1h-4z"/>
+    <path fill="#0e3a53" d="M5 4h1v1h-1zM5 5h1v1h-1zM5 6h1v1h-1zM12 7h1v1h-1z"/>
+    <path fill="#ffffff" d="M8 4h2v1h-2zM8 5h2v1h-2zM1 7h5v1h-5zM1 8h6v1h-6zM13 8h1v1h-1zM6 9h8v1h-8zM6 10h8v1h-8z"/>
+    <path fill="#000000" d="M0 5h1v1h-1zM0 6h1v1h-1zM0 7h1v1h-1zM13 7h1v1h-1zM0 8h1v1h-1zM14 8h1v1h-1zM0 9h1v1h-1zM15 9h1v1h-1zM15 10h1v1h-1zM14 11h1v1h-1zM0 12h2v1h-2zM13 12h1v1h-1zM0 13h1v1h-1zM11 13h2v1h-2zM0 14h11v1h-11z"/>
+    <path fill="#4c3d40" d="M1 6h4v1h-4z"/>
+    <path fill="#bdb494" d="M7 8h1v1h-1zM12 8h1v1h-1zM5 9h1v1h-1zM14 9h1v1h-1zM14 10h1v1h-1zM5 11h9v1h-9zM5 12h7v1h-7zM4 13h6v1h-6z"/>
+  </g>
+  <text x="605" y="175" transform="scale(.1)" fill="#fff" text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif" font-size="100" font-weight="bold" letter-spacing="12.5" textLength="530">PHASER</text>
+</svg>

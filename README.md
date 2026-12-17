@@ -74,15 +74,15 @@ Este espacio reúne mis proyectos, experimentos y aprendizajes técnicos, desde 
 
 ### Blockchain · Tezos
 
-[![SmartPy](https://img.shields.io/badge/SmartPy-2C7DF7?style=for-the-badge)](https://smartpy.tezos.com/)
-[![PyTezos](https://img.shields.io/badge/PyTezos-3776AB?style=for-the-badge)](https://pytezos.org/)
-[![Taquito](https://img.shields.io/badge/Taquito-0F8C8C?style=for-the-badge)](https://taquito.io/)
+[![SmartPy](assets/badges/smartpy.svg)](https://smartpy.tezos.com/)
+[![PyTezos](assets/badges/pytezos.svg)](https://pytezos.org/)
+[![Taquito](assets/badges/taquito.svg)](https://taquito.io/)
 
 Smart contracts con **SmartPy** e integración con **Tezos** desde Python y JavaScript mediante **PyTezos** y **Taquito**.
 
 ### Game Development
 
-[![Phaser](https://img.shields.io/badge/Phaser-111827?style=for-the-badge)](https://docs.phaser.io/)
+[![Phaser](assets/badges/phaser.svg)](https://docs.phaser.io/)
 [![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org/)
 
 Desarrollo de videojuegos con **Phaser** y **Godot**, con foco en prototipado, mecánicas de juego y rendimiento.
@@ -108,7 +108,7 @@ Desarrollo de videojuegos con **Phaser** y **Godot**, con foco en prototipado, m
 
 ### CI/CD & Repositorios
 
-![Woodpecker CI](https://img.shields.io/badge/Woodpecker_CI-111827?style=for-the-badge)
+[![Woodpecker CI](assets/badges/woodpecker-ci.svg)](https://woodpecker-ci.org/)
 ![Gitea](https://img.shields.io/badge/Gitea-609926?style=for-the-badge&logo=gitea&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
