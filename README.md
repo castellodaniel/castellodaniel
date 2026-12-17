@@ -59,7 +59,6 @@ Este espacio reúne mis proyectos, experimentos y aprendizajes técnicos, desde 
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 ### Frontend
 
@@ -70,7 +69,8 @@ Este espacio reúne mis proyectos, experimentos y aprendizajes técnicos, desde 
 ### Fullstack
 
 ![AdonisJS](https://img.shields.io/badge/AdonisJS-5A45FF?style=for-the-badge&logo=adonisjs&logoColor=white)
-[![Loco](https://img.shields.io/badge/Loco-111827?style=for-the-badge)](https://loco.rs/)
+[![Loco](assets/badges/loco.svg)](https://loco.rs/)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 ### Blockchain · Tezos
 
@@ -97,11 +97,11 @@ Desarrollo de videojuegos con **Phaser** y **Godot**, con foco en prototipado, m
 ### Cache & Memoria
 
 ![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-![Valkey](https://img.shields.io/badge/Valkey-165D72?style=for-the-badge&logo=valkey&logoColor=white)
+[![Valkey](assets/badges/valkey.svg)](https://valkey.io/)
 
 ### Colas, eventos y tareas asíncronas
 
-![BullMQ](https://img.shields.io/badge/BullMQ-C62925?style=for-the-badge)
+[![BullMQ](assets/badges/bullmq.svg)](https://bullmq.io/)
 ![AdonisJS Queues](https://img.shields.io/badge/AdonisJS_Queues-5A45FF?style=for-the-badge&logo=adonisjs&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
